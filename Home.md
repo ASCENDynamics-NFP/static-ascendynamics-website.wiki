@@ -4,6 +4,16 @@ Welcome to the static-ascendynamics-website wiki!  This is the initial static ve
 ASCENDynamics, a non-for-profit organization, is an incubator for worker-owned cooperatives providing technical, networking and other resources to various entities, especially startups, to help them succeed.  We will try to help entrepreneurs create worker-owned cooperative startups by providing them with technical, marketing, development, funding and networking resources. 
 ASENDynamics will create a platform for nonprofit organizations to collaborate, increase their outreach, and improve their impact as well as a think tank towards a utopian society.
 
+### Who: 
+ASCENDynamics target demographic will be NGOs that would like to connect with other NGOs and entrepreneurs that would like to create worker-owned cooperatives.
+
+### What:
+ASCENDynamics will provide various networking resources to optimize the way that NGOs collaborate between each other, their customers and entrepreneurs.
+
+### How:
+ASCENDynamics will create a platform that allows for networking and collaboration between NGOs, customers and entrepreneurs.  
+
+
 #### Image Websites
 * Unsplash: https://unsplash.com/
 * Pexels: https://www.pexels.com/
