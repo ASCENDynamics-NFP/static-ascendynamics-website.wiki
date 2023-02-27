@@ -1,4 +1,4 @@
-Welcome to the static-ascendynamics-website wiki!
+Welcome to the static-ascendynamics-website wiki!  This is the initial static version of our website.  
 
 ### Mission Statement:
 ASCENDynamics, a non-for-profit organization, is an incubator for worker-owned cooperatives providing technical, networking and other resources to various entities, especially startups, to help them succeed.  We will try to help entrepreneurs create worker-owned cooperative startups by providing them with technical, marketing, development, funding and networking resources. 
